@@ -1,0 +1,25 @@
+Entidad: Reporte
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- categoria
+- fecha
+- estado
+
+Propósito:
+Guardar los reportes o incidencias que registran los ciudadanos para facilitar su seguimiento y solución.
+
+
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre
+- correo
+- rol
+- contraseña
+
+Propósito:
+Almacenar la información de los usuarios de la plataforma y controlar el acceso según su rol (ciudadano, coordinador o administrador).
